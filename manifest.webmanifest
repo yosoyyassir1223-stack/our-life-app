@@ -1,0 +1,9 @@
+{
+  "name": "OUR LIFE",
+  "short_name": "OUR LIFE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8f8",
+  "theme_color": "#fff7f8",
+  "description": "Vuestro espacio privado para organizar la vida juntos."
+}
